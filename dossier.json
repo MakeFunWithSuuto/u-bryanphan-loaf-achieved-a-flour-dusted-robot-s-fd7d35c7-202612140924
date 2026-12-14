@@ -1,0 +1,15 @@
+{
+  "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough",
+  "competition": "u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7",
+  "entrypoint": "main.py",
+  "runtime": "python3.13 (stdlib only, -P -s)",
+  "output": {
+    "path": "/output/entry.png",
+    "format": "jpeg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 735719,
+    "sha256": "4baae4a3c5c4cd4ab96c24da38e0415412ec643b30c7e5f3593425daba1605f9"
+  },
+  "scene_summary": "Warm 3D animated feature concept art of a tiny vintage sage-teal kitchen robot dusted heavily in flour, wearing a striped cream-and-terracotta linen apron with powdery smudges and a 3-fingered mechanical claw print, its single warm golden-amber lens eye squinting upward in earnest pride while both articulated arms hoist a tilted oak board bearing a hilariously lopsided, sagging sourdough loaf about to slide off the edge amid a backlit morning flour cloud and knocked-over flour sack."
+}
