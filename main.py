@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 MAX_BYTES = 1_048_576
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024
-EXPECTED_SHA256 = "55cada588e376d1dc602dd21db1cfb3c32b209af837fb2cdebed77a93a5e2d75"
+EXPECTED_SHA256 = "d9195fe977c432a46aa9d65c122da8c41fe3b2399f7069ad1d6782a9b81275ca"
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 SOF_MARKERS = {
     0xC0, 0xC1, 0xC2, 0xC3,
